@@ -38,10 +38,6 @@ The `Fraud_Label` column is used to distinguish fraudulent transactions from leg
 - Financial Impact Analysis
 - Fraud Pattern and Trend Analysis
 
-## Preview
-
-[Fraud Analysis Dashboard](https://github.com/JoshChisom/Fraud-Detection-Analysis/blob/main/clean%20fraud%20data.csv)
-
 ## Key Insights
 This section highlights the major findings discovered during the analysis, including fraud trends, transaction patterns, and the financial impact of fraudulent activities.
 
