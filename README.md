@@ -20,7 +20,7 @@ The `Fraud_Label` column is used to distinguish fraudulent transactions from leg
 ## Tools and Technologies
 - Microsoft Excel – Data cleaning and preliminary analysis.
 - SQL – Data extraction, querying, and analysis.
-- Power BI / Tableau – Data visualization and dashboard development.
+- Tableau – Data visualization and dashboard development.
 
 ## Key Performance Indicators (KPIs)
 - Total Transactions
@@ -56,4 +56,4 @@ This project demonstrates how data analytics can be applied to financial transac
 ## Author
 **Joshua Chisom**
 
-Aspiring Data Analyst | SQL | Microsoft Excel | Power BI | Tableau
+Data Analyst | SQL | Microsoft Excel | Power BI | Tableau
